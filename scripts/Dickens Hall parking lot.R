@@ -74,8 +74,18 @@ df.elev <- data.frame (elev = pt.elev$ele,
 #m1 <- lm(elev~1,data=df.elev) # Intercept only model (i.e., the parking lot is perfectly flat)
 m1 <- lm(elev~s1+I(s1^2)+s2+I(s2^2),data=df.elev)
 
+install.packages("AICcmodavg")
+library(AICcmodavg)
 m1 <- lm(elev~1,data=df.elev)
 summary(m1)
+AICc(m1)
+
+
+m2 <- lm(elev~1,data=df.elev)
+summary(m1)
+AICc(m1)
+
+
 # Try low-rank Gaussian process (i.e., modern kriging model)
 #library(mgcv)
 #m1 <- gam(elev~s(s1,s2,bs="gp"),data=df.elev)
