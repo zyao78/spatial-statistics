@@ -39,8 +39,7 @@ gpx_file_path <- "/Users/a123/Desktop/TOM/kriging/data/bushnell_pl.gpx"
 pt.elev <- st_read(gpx_file_path ,layer = "track_points")
 
 
-studyarea <- "/Users/a123/Desktop/TOM/kriging/data/bushnell parking lot.kmz"
-sf.study.area <- st_read("/Users/a123/Desktop/TOM/kriging/data/bushnell parking lot.kmz")
+
 
 ####
 
